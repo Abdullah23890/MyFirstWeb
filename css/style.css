@@ -1,0 +1,655 @@
+body{
+    color: black;
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.navbar-toggler{
+    background-color: orange;
+}
+
+.navbar-toggler:hover{
+    background-color: orangered;
+    color: navy;
+    cursor: progress;
+}
+
+.navbar-brand img{
+    height:45px;
+    width: 80px;
+    cursor:not-allowed;
+}
+
+.dropdown-menu{
+    background-color: orange;
+    color: rgb(75, 75, 90);
+    width: 5rem;
+}
+
+.dropdown-item:hover{
+background-color: #fff;
+font-family: chi;
+cursor: copy;
+}
+
+#products{
+    color: navy;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: navy;
+    font-size: 2rem;
+    cursor: help;
+    border: none; 
+}
+
+#products:hover{
+  color: blue;
+}
+
+.navbar-nav{
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    font-family: Arial, Helvetica, sans-serif;
+    color: navy;
+}
+
+.nav-item1:hover{
+    text-decoration: underline blue;
+}
+
+.nav-item2:hover{
+    text-decoration: underline blue;
+    
+}
+
+.nav-item4:hover{
+    text-decoration: underline blue;
+    
+}
+
+.nav-item3:hover{
+    text-decoration: underline blue;
+    
+}
+ #brands{
+    text-align: center;
+    color: black;
+    color: navy;
+ }
+
+ #b1{
+    color: orange;
+ }
+.company-name{
+    font-size: 3rem;
+    text-align: center;
+    color: goldenrod;
+    font-family: Arial Narrow;
+}
+
+.video1{
+    margin-left: 13px;
+    width: 300px;
+    height: 300px;
+    border: 3px groove goldenrod;
+    cursor: help;
+}
+#says{
+    color:navy;
+    text-align: center;
+    font-weight: bold;
+}
+#b2{
+    color: orange;
+    text-align: center;
+    font-weight: bold;
+}
+.footer2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+/*extra extra larger screen*/
+@media(max-width:5304px){
+    #brands{
+        font-size: 6rem;
+    }
+    .text-center{
+        font-size: 5rem;
+    }
+    .video1{
+        width: 1300px;
+        height: 600px;
+        margin-left: 220px;
+    }
+    #says{
+        font-size: 4.5rem;
+        text-align: center;
+    }
+        .about_index{
+        margin: 1rem;
+            font-family: Arial;
+        }
+    #b2{
+        font-size: 4rem;
+        text-align: center;
+    }
+    .about_heading{
+        font-size: 5.5rem;
+    }
+    .about_index{
+        font-size: 3rem;
+    }
+    .company-name{
+        font-size: 5.5rem;
+    }
+    .pm1{
+        font-size: 6rem;
+    }
+    .qlhead{
+        font-size: 3rem;
+    }
+    .ql1{
+        font-size: 2rem;
+    }
+    .ql2{
+        font-size: 2rem;
+    }
+    .ql3{
+        font-size: 2rem;
+    }
+    .ql4{
+        font-size: 2rem;
+    }
+    .ci1{
+        font-size: 2rem;
+    }
+    .ciheads{
+    font-size: 3rem;
+    }
+    .abhead{
+        font-size: 3rem;
+    }
+    .ab1{
+        font-size: 1.8rem;
+    }
+    .footer2{
+        font-size: 3rem;
+    }
+    .developed{
+        font-size: 5rem;
+    }
+    .ql5{
+        font-size: 2rem;
+    }
+}
+/*extra large screen*/
+@media(max-width:1500px){
+    #brands{
+        font-size: 5rem;
+    }
+    .text-center{
+        font-size: 3rem;
+    }
+    .video1{
+        width: 700px;
+        height: 450px;
+        margin-left: 300px;
+    }
+    #says{
+        font-size: 2.5rem;
+        text-align: center;
+    }
+    #b2{
+        font-size: 2.5rem;
+        text-align: center;
+    }
+    .about_heading{
+        font-size: 4.7rem;
+    }
+    .about_index{
+        font-size: 2rem;
+    }
+    .company-name{
+        font-size: 3.7rem;
+    }
+    .pm1{
+        font-size:4.5rem;
+    }
+    .qlhead{
+        font-size: 2.3rem;
+    }
+    .ql1{
+        font-size: 1.8rem;
+    }
+    .ql2{
+        font-size: 1.8rem;
+    }
+    .ql3{
+        font-size: 1.8rem;
+    }
+    .ql4{
+        font-size: 1.8rem;
+    }
+    .ci1{
+        font-size: 1.8rem;
+    }
+    .ciheads{
+    font-size: 2.3rem;
+    }
+    .abhead{
+        font-size: 2.4rem;
+    }
+    .ab1{
+        font-size: 1.7rem;
+    }
+    .footer2{
+        font-size: 2rem;
+    }
+    .developed{
+        font-size: 2.5rem;
+    }
+    .ql5{
+        font-size: 1.7rem;
+    }
+}
+/*large screen*/
+@media(max-width:1200px){
+    #brands{
+        font-size: 3rem;
+}
+.text-center{
+    font-size: 2.6rem;
+}
+    .video1{
+        width: 500px;
+        height: 350px;
+        margin-left: 170px;
+    }
+    #says{
+        font-size: 1.7rem;
+        text-align: center;
+    }
+    #b2{
+        font-size: 1.7rem;
+        text-align: center;
+    }
+    .about_heading{
+        font-size: 3rem;
+    }
+    .about_index{
+        font-size: 1.2rem;
+    }
+    .company-name{
+        font-size: 3rem;
+    }
+    .pm1{
+        font-size: 3rem;
+    }
+    .qlhead{
+        font-size: 1.8rem;
+    }
+    .ql1{
+        font-size: 1.3rem;
+    }
+    .ql2{
+        font-size: 1.3rem;
+    }
+    .ql3{
+        font-size: 1.3rem;
+    }
+    .ql4{
+        font-size: 1.3rem;
+    }
+    .ci1{
+        font-size: 1.3rem;
+    }
+    .ciheads{
+    font-size: 1.8rem;
+    }
+    .abhead{
+        font-size: 1.8rem;
+    }
+    .ab1{
+        font-size: 1.5rem;
+    }
+    .footer2{
+        font-size: 1.8rem;
+    }
+    .developed{
+        font-size: 2rem;
+    }
+    .ql5{
+        font-size: 1.3rem;
+    }
+}
+/*tablet*/
+@media(max-width:768px){
+    #brands{
+        font-size: 2.3rem;
+    }
+    .text-center{
+        font-size: 2rem;
+    }
+    .video1{
+        width: 350px;
+        height: 300px;
+        margin-left: 15px;
+    }
+    #says{
+        font-size: 1.3rem;
+        text-align: center;
+    }
+    #b2{
+        font-size: 1.3rem;
+        text-align: center;
+    }
+    .about_heading{
+        font-size: 2.2rem;
+    }
+    .about_index{
+        font-size: 1rem;
+    }
+    .company-name{
+        font-size: 2.5rem;
+    }
+    .pm1{
+        font-size: 2.3rem;
+    }
+    .qlhead{
+        font-size: 1.8rem;
+    }
+    .ql1{
+        font-size: 1.3rem;
+    }
+    .ql2{
+        font-size: 1.3rem;
+    }
+    .ql3{
+        font-size: 1.3rem;
+    }
+    .ql4{
+        font-size: 1.3rem;
+    }
+    .ci1{
+        font-size: 1.3rem;
+    }
+    .ciheads{
+    font-size: 1.8rem;
+    }
+    .abhead{
+        font-size: 1.8rem;
+    }
+    .ab1{
+        font-size: 1.2rem;
+    }
+    .footer2{
+        font-size: 1.2rem;
+    }
+    .developed{
+        font-size: 1.5rem;
+    }
+    .ql5{
+        font-size: 1.2rem;
+    }
+}
+/*small mobile*/
+@media(max-width:576px){
+    #brands{
+        font-size: 1rem;
+    }
+    .text-center{
+        font-size: 1rem;
+    }
+    .video1{
+        width: 260px;
+        height: 300px;
+        margin-left: 20px;
+        display: flex;
+        align-items: center;
+    }
+    #says{
+        font-size: 1rem;
+        text-align: center;
+    }
+    #b2{
+        font-size: 1rem;
+        text-align: center;
+    }
+    .about_heading{
+        font-size: 2rem;
+    }
+    .about_index{
+        font-size: 1rem;
+        margin: 1rem;
+    }
+    .company-name{
+        font-size: 1.6rem;
+    }
+    .pm1{
+        font-size: 1.3rem;
+    }
+    .qlhead{
+        font-size: 1rem;
+    }
+    .ql1{
+        font-size: 1rem;
+    }
+    .ql2{
+        font-size: 1rem;
+    }
+    .ql3{
+        font-size: 1rem;
+    }
+    .ql4{
+        font-size: 1rem;
+    }
+    .ciheads{
+    font-size: 1rem;
+    }
+    .ci1{
+        font-size: 1rem;
+    }
+    .abhead{
+        font-size: 2rem;
+    }
+    .ab1{
+        font-size: 1rem;
+    }
+    .footer2{
+        font-size: 1rem;
+    }
+    .developed{
+        font-size: 1.4rem;
+    }
+    .ql5{
+        font-size: 1rem;
+    }
+}
+
+.d-block{
+    border: 3px solid yellow;
+}
+.about_heading{
+    text-align: center;
+    color: orange;
+    font-weight: bolder;
+}
+.about_index{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: navy;
+    text-align: center;
+}
+
+.abhead{
+    color: orange;
+    font-weight: bolder;
+}
+
+.ab1{
+    color: navy;
+    font-weight: bold;
+    text-align: center;
+}
+.qlhead{
+    color: orange;
+    font-weight: bolder;
+    text-align: center;
+}
+
+.ql1{
+    text-decoration: none;
+    color: navy;
+    text-align: center;
+    font-weight: bold;
+}
+.ql2{
+    text-decoration: none;
+    color: navy;
+    font-weight: bold;
+}
+.ql3{
+    text-decoration: none;
+    color: navy;
+    font-weight: bold;
+}
+.ql4{
+    text-decoration: none;
+    color: navy;
+    font-weight: bold;
+}
+
+.ql1:hover{
+    color: blue;
+}
+
+.ql2:hover{
+    color: blue;
+}
+
+.ql3:hover{
+    color: blue;
+}
+
+.ql4:hover{
+    color: blue;
+}
+
+.ql5{
+    text-align: center;
+    color: navy;
+    font-weight: bolder;
+
+}
+.ql5:hover{
+    color: blue;
+}
+.ciheads{
+    color: orange;
+    font-weight:bolder ;
+    text-align: center;
+}
+.ci1{
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+.container-fluid-footer2{
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer3{
+    background-color: navy;
+    width: 100%;
+    height: 60px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.developed{
+    text-align: center;
+    font-size: 1.3rem;
+    color: orange;
+    font-family: arial narrow;
+    cursor: not-allowed;
+}
+.footer3:hover{
+    background-color: blue;
+    font-weight: bolder;
+    cursor: not-allowed;
+}
+.ci1{
+    color: navy;
+    font-weight: bolder;
+    text-decoration: none;
+}
+.ci1:hover{
+    color: blue;
+}
+/* styles.css */
+
+/* Custom testimonial card design */
+.testimonial-card {
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  height: 100%;
+  background-color: #fff;
+  transition: transform 0.3s;
+}
+
+.testimonial-card:hover {
+  transform: scale(1.02);
+}
+
+/* Name style */
+.testimonial-name {
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #0d6efd;
+}
+
+/* Comment text style */
+.testimonial-comment {
+  font-style: italic;
+  color: #444;
+}
+
+/* style.css */
+
+
+.carousel-inner {
+  text-align: center;
+}
+
+.brand-card {
+  background-color: white;
+  border-radius: 15px;
+  padding: 40px 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin: 20px auto;
+  max-width: 400px;
+  transition: transform 0.3s;
+}
+
+.brand-card:hover {
+  transform: scale(1.03);
+}
+
+.brand-icon {
+  font-size: 50px;
+  color: #0d6efd;
+  margin-bottom: 15px;
+}
+
+.brand-name {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #333;
+}

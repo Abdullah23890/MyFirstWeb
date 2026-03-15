@@ -1,0 +1,120 @@
+body{
+    padding: 0px;
+    margin: 0px;
+}
+
+
+.navbar-toggler{
+    background-color: orange;
+    color: navy;
+    font-weight: bolder;
+    color: navy;
+    font-weight: bolder;
+    border: 3px solid navy;
+}
+
+.navbar-toggler:hover{
+    border: 3px solid rgb(22, 22, 231);
+}
+
+.breadcrumb{
+    height: 200px;
+   font-weight: bold;
+   text-align: center;
+   align-items: center;
+   justify-content: center;
+}
+
+.breadcrumb-item-active{
+    color: navy;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.breadcrumb-item{
+font-size: 1.5rem;
+}
+
+ /*extra extra larger screen*/
+ @media(max-width:5304px){
+    .breadcrumb{
+        font-size: 3rem;
+    }
+    .breadcrumb-item-active{
+        font-size: 3rem;
+    }
+    .developed{
+        font-size: 5rem;
+    }
+}
+
+/*extra large screen*/
+@media(max-width:1500px){
+    .breadcrumb{
+        font-size: 2.5rem;
+    }
+    .breadcrumb-item-active{
+        font-size: 2.5rem;
+    }
+    .developed{
+        font-size: 2.5rem;
+    }
+}
+
+/*large screen*/
+@media(max-width:1200px){
+    .breadcrumb{
+        font-size: 1.9rem;
+    }
+    .breadcrumb-item-active{
+        font-size: 1.9rem;
+    }
+    .developed{
+        font-size: 2rem;
+    }
+}
+
+/*tablet*/
+@media(max-width:768px){
+    .breadcrumb{
+        font-size: 1.7rem;
+    }
+    .breadcrumb-item-active{
+        font-size: 1.7rem;
+    }
+    .developed{
+        font-size: 1.5rem;
+    }
+}
+
+/*small mobile*/
+@media(max-width:576px){
+    .breadcrumb{
+        font-size: 1.5rem;
+    }
+    .breadcrumb-item-active{
+        font-size: 1.5rem;
+    }
+    .developed{
+        font-size: 1.4rem;
+}
+}
+
+.footer3{
+    background-color: navy;
+    width: 100%;
+    height: 60px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.developed{
+    text-align: center;
+    font-size: 1.3rem;
+    color: orange;
+    font-family: arial narrow;
+}
+.footer3:hover{
+    background-color: blue;
+    font-weight: bolder;
+}

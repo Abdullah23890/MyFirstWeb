@@ -1,0 +1,507 @@
+.breadcrumb{
+    height: 200px;
+   font-weight: bold;
+   text-align: center;
+   align-items: center;
+   justify-content: center;
+}
+.navbar-toggler{
+    background-color: orange;
+    color: navy;
+    font-weight: bolder;
+    color: navy;
+    font-weight: bolder;
+    border: 3px solid navy;
+}
+
+.navbar-toggler:hover{
+    border: 3px solid rgb(22, 22, 231);
+}
+
+.breadcrumb-item-active{
+    color: navy;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.breadcrumb-item{
+font-size: 1.5rem;
+}
+
+.welcome{
+    color: orange;
+    font-size: 1.3rem;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.about-para-1{
+    color: navy;
+    font-family: arial narrow;
+    font-size: 1rem;
+    text-align: center;
+    margin: 1rem;
+    font-family: Arial;
+}
+
+.b1{
+    color: orange;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.b1:hover{
+    color: orangered;
+}
+
+.p1{
+    color: navy;
+    font-family: arial narrow;
+    text-align: center;
+    margin: 1rem;
+}
+
+.b2{
+    color: orange;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bolder;
+    text-align: center;
+}
+.b2:hover{
+    color: orangered;
+}
+.p2{
+    color: navy;
+    font-family: arial narrow;
+    text-align: center;
+    margin: 1rem;
+}
+.ci1{
+    text-decoration: none;
+    color: navy;
+    font-weight: bold;
+}
+.ci1:hover{
+    color: blue;
+}
+
+
+/*extra extra larger screen*/
+@media(max-width:5304px){
+    .breadcrumb{
+        font-size: 3rem;
+    }
+    .breadcrumb-item-active{
+        font-size: 3rem;
+    }
+    .welcome{
+    font-size: 3rem;
+    }   
+    .about-para-1{
+        font-size: 2.5rem;
+    } 
+    .b1{
+        font-size: 3rem;
+        text-align: center;
+    }
+    .p1{
+        font-size: 2.5rem;
+        text-align: center;
+    }
+    .b2{
+     font-family: 3rem;
+     text-align: center;
+    }
+    .p2{
+        font-size: 2.5rem;
+        text-align: center;
+    }
+    .ci1{
+        font-size: 2rem;
+    }
+    .qlhead{
+        font-size: 3rem;
+    }
+    .ql1{
+        font-size: 2rem;
+    }
+    .ql2{
+        font-size: 2rem;
+    }
+    .ql3{
+        font-size: 2rem;
+    }
+    .ql4{
+        font-size: 2rem;
+    }
+    .ciheads{
+    font-size: 3rem;
+    }
+    .abhead{
+        font-size: 3rem;
+    }
+    .ab1{
+        font-size: 1.8rem;
+    }
+    .footer2{
+        font-size: 3rem;
+    }
+    .developed{
+        font-size: 5rem;
+    }
+    .ql5{
+        font-size: 2rem;
+    }
+}
+
+/*extra large screen*/
+@media(max-width:1500px){
+    .breadcrumb{
+        font-size: 2.5rem;
+    }
+    .breadcrumb-item-active{
+        font-size: 2.5rem;
+    }
+    .welcome{
+    font-size: 2.7rem;
+    }   
+    .about-para-1{
+        font-size: 2.2rem;
+    } 
+    .b1{
+        font-size: 2.7rem;
+    }
+    .p1{
+        font-size: 2.2rem;
+    }
+    .b2{
+        font-size: 2.7rem;
+    }
+    .p2{
+        font-size: 2.7rem;
+    }
+    .ci1{
+        font-size: 1.8rem;
+    }
+    .qlhead{
+        font-size: 2.3rem;
+    }
+    .ql1{
+        font-size: 1.8rem;
+    }
+    .ql2{
+        font-size: 1.8rem;
+    }
+    .ql3{
+        font-size: 1.8rem;
+    }
+    .ql4{
+        font-size: 1.8rem;
+    }
+    .ciheads{
+    font-size: 2.3rem;
+    }
+    .abhead{
+        font-size: 2.4rem;
+    }
+    .ab1{
+        font-size: 1.7rem;
+    }
+    .footer2{
+        font-size: 2rem;
+    }
+    .developed{
+        font-size: 2.5rem;
+    }
+    .ql5{
+        font-size: 1.6rem;
+    }
+}
+
+/*large screen*/
+@media(max-width:1200px){
+    .breadcrumb{
+        font-size: 1.9rem;
+    }
+    .breadcrumb-item-active{
+        font-size: 1.9rem;
+    }
+    .welcome{
+    font-size: 2rem;
+    }   
+    .about-para-1{
+        font-size: 1.7rem;
+    } 
+    .b1{
+        font-size: 2rem;
+    }
+    .p1{
+        font-size: 1.7rem;
+    }
+    .b2{
+        font-size: 2rem;
+    }
+    .p2{
+        font-size: 1.7rem;
+     }
+     .ci1{
+        font-size: 1.3rem;
+    }
+     .qlhead{
+        font-size: 1.8rem;
+    }
+    .ql1{
+        font-size: 1.3rem;
+    }
+    .ql2{
+        font-size: 1.3rem;
+    }
+    .ql3{
+        font-size: 1.3rem;
+    }
+    .ql4{
+        font-size: 1.3rem;
+    }
+    .ciheads{
+    font-size: 1.8rem;
+    }
+    .abhead{
+        font-size: 1.8rem;
+    }
+    .ab1{
+        font-size: 1.5rem;
+    }
+    .footer2{
+        font-size: 1.8rem;
+    }
+    .developed{
+        font-size: 2rem;
+    }
+    .ql5{
+        font-size: 1.3rem;
+    }
+}
+
+/*tablet*/
+@media(max-width:768px){
+    .breadcrumb{
+        font-size: 1.7rem;
+    }
+    .breadcrumb-item-active{
+        font-size: 1.7rem;
+    }
+    .welcome{
+    font-size: 1.8rem;
+    }   
+    .about-para-1{
+        font-size: 1.5rem;
+    } 
+    .b1{
+        font-size: 1.8rem;
+    }
+    .p1{
+        font-size: 1.5rem;
+    }
+    .b2{
+        font-size: 1.8rem;
+     }
+     .p2{
+        font-size: 1.5rem;
+     }
+     .ci1{
+        font-size: 1.3rem;
+    }
+     .qlhead{
+        font-size: 1.8rem;
+    }
+    .ql1{
+        font-size: 1.3rem;
+    }
+    .ql2{
+        font-size: 1.3rem;
+    }
+    .ql3{
+        font-size: 1.3rem;
+    }
+    .ql4{
+        font-size: 1.3rem;
+    }
+    .ciheads{
+    font-size: 1.8rem;
+    }
+    .abhead{
+        font-size: 1.8rem;
+    }
+    .ab1{
+        font-size: 1.5rem;
+    }
+    .footer2{
+        font-size: 1.8rem;
+    }
+    .developed{
+        font-size: 2rem;
+    }
+    .ql5{
+        font-size: 1.2rem;
+    }
+}
+
+/*small mobile*/
+@media(max-width:576px){
+    .breadcrumb{
+        font-size: 1.5rem;
+    }
+    .breadcrumb-item-active{
+        font-size: 1.5rem;
+    }
+    .welcome{
+    font-size: 1.5rem;
+    }  
+    .about-para-1{
+        font-size: 1.3rem;
+    } 
+    .b1{
+        font-size: 1.5rem;
+    }
+    .p1{
+        font-size: 1.3rem;
+    }
+    .b2{
+       font-size: 1.5rem;
+    }
+    .p2{
+        font-size: 1.3rem;
+    }
+    .ci1{
+        font-size: 1rem;
+    }
+    .qlhead{
+        font-size: 1rem;
+    }
+    .ql1{
+        font-size: 1rem;
+    }
+    .ql2{
+        font-size: 1rem;
+    }
+    .ql3{
+        font-size: 1rem;
+    }
+    .ql4{
+        font-size: 1rem;
+    }
+    .ciheads{
+    font-size: 1rem;
+    }
+    .abhead{
+        font-size: 1.5rem;
+    }
+    .ab1{
+        font-size: 1rem;
+    }
+    .footer2{
+        font-size: 1rem;
+    }
+    .developed{
+        font-size: 1.4rem;
+    }
+    .ql5{
+        font-size: 1rem;
+    }
+}
+
+.abhead{
+    color: orange;
+    font-weight: bolder;
+    font-size: 3rem;
+}
+
+.ab1{
+    color: navy;
+    font-weight: bold;
+    text-align: center;
+}
+.qlhead{
+    color: orange;
+    font-weight: bolder;
+    text-align: center;
+}
+
+.ql1{
+    text-decoration: none;
+    color: navy;
+    text-align: center;
+    font-weight: bold;
+}
+.ql2{
+    text-decoration: none;
+    color: navy;
+    font-weight: bold;
+}
+.ql3{
+    text-decoration: none;
+    color: navy;
+    font-weight: bold;
+}
+.ql4{
+    text-decoration: none;
+    color: navy;
+    font-weight: bold;
+}
+
+.ql1:hover{
+    color: blue;
+}
+
+.ql2:hover{
+    color: blue;
+}
+
+.ql3:hover{
+    color: blue;
+}
+
+.ql4:hover{
+    color: blue;
+}
+
+.ql5{
+    text-align: center;
+    color: navy;
+    font-weight: bolder;
+
+}
+.ql5:hover{
+    color: blue;
+}
+.ciheads{
+    color: orange;
+    font-weight:bolder ;
+    text-align: center;
+}
+
+.container-fluid-footer2{
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer3{
+    background-color: navy;
+    width: 100%;
+    height: 60px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.developed{
+    text-align: center;
+    font-size: 1.3rem;
+    color: orange;
+    font-family: arial narrow;
+}
+.footer3:hover{
+    background-color: blue;
+    font-weight: bolder;
+}
